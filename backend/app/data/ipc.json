@@ -1,0 +1,29 @@
+[
+  {
+    "code": "IPC",
+    "section": "498A",
+    "title": "Cruelty by husband or relatives of husband",
+    "text": "Whoever, being the husband or the relative of the husband of a woman, subjects such woman to cruelty shall be punished...",
+    "summary": "Penalizes cruelty by husband or his relatives; commonly used in domestic cruelty/dowry cases.",
+    "keywords": ["498A", "cruelty", "dowry", "domestic"],
+    "updated_on": "2024-01-10"
+  },
+  {
+    "code": "IPC",
+    "section": "441",
+    "title": "Criminal trespass",
+    "text": "Whoever enters into or upon property in the possession of another with intent to commit an offence, or to intimidate, insult or annoy any person in possession of such property...",
+    "summary": "Defines criminal trespass: unlawful entry with intent to offend/intimidate/annoy.",
+    "keywords": ["trespass", "441"],
+    "updated_on": "2024-01-10"
+  },
+  {
+    "code": "IPC",
+    "section": "378",
+    "title": "Theft",
+    "text": "Whoever, intending to take dishonestly any movable property out of the possession of any person without that person's consent, moves that property...",
+    "summary": "Defines theft and its essential ingredients under IPC 378.",
+    "keywords": ["theft", "stolen", "378"],
+    "updated_on": "2024-01-10"
+  }
+]

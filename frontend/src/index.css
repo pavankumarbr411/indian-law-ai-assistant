@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Minimal global tweaks to complement Tailwind */
+:root {
+  color-scheme: dark;
+  --ring: 0 0% 100%;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+* {
+  @apply selection:bg-indigo-500/40 selection:text-white;
+}
